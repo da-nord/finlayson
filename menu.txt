@@ -1,0 +1,8 @@
+tuomas kivioja part 2
+
+01 installing
+02 first
+03 variables
+04 quiz
+05 funky code
+06 quiz
