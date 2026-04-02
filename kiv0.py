@@ -27,7 +27,7 @@ def remove_element(nums, val):
 def begin():
     #notepad++ moet in PATH zitten
     # Replace 'a.py' with the full path if needed
-    script_path = r".\0_READ_THIS.md"
+    script_path = r"begin.md"
     notepad_path = r"C:\Program Files\Notepad++\notepad++.exe" 
     subprocess.run([notepad_path, script_path])    
 
@@ -117,6 +117,12 @@ def hoppa():
     webbrowser.open("https://academy.internetmadecoder.com/#/factor-one")
 
 
+def techville_i():
+    # Replace 'a.py' with the full path if needed
+    script_path = r"running.png"
+    fsviewer_path = r"C:\_\fs_viewer\FSViewer.exe" 
+    subprocess.Popen([fsviewer_path, script_path])  
+
 
 def techville_i():
     # Replace 'a.py' with the full path if needed
@@ -136,6 +142,7 @@ def techville_t():
 def techville_r():
     # Replace 'a.py' with the full path if needed
     script_path = r"techville.py"
+    os.startfile("begin.md")
     subprocess.Popen(["python", script_path])    
 
 

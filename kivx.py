@@ -26,8 +26,8 @@ root.geometry('600x1000') #root.geometry('600x1000+100+150')
 root.wm_attributes("-topmost", 1)
 
 
-menu = Button(root, bg="yellow", text="BEGIN", command=begin)
-menu.pack(side=TOP, anchor=NE)
+menub = Button(root, bg="yellow", text="BEGIN", command=begin)
+menub.pack(side=TOP, anchor=NE)
 
 menu = Button(root, bg="lightblue", text="menu", command=menu)
 menu.pack(side=TOP, anchor=NE)
